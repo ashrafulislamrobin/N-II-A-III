@@ -8,9 +8,9 @@ The project demonstrates relational database design, primary and foreign keys, c
 
 ## Submission Links
 
-- **GitHub repository:** [https://github.com/ashrafulislamrobin/N-II-A-III](YOUR_REPOSITORY_URL)
-- **ERD diagram:** [https://drawsql.app/teams/ashrafulislamrobin/diagrams/eventhive-database-design-sql-queries](https://drawsql.app/teams/ashrafulislamrobin/diagrams/eventhive-database-design-sql-queries)
-- **Viva video:** [https://drive.google.com/drive/folders/18fqq-TaWgy4HAmMEVoD9gfMPBNpAGQI6?usp=sharing](https://drive.google.com/drive/folders/18fqq-TaWgy4HAmMEVoD9gfMPBNpAGQI6?usp=sharing)
+- **GitHub repository:** https://github.com/ashrafulislamrobin/N-II-A-III
+- **ERD diagram:** https://drawsql.app/teams/ashrafulislamrobin/diagrams/eventhive-database-design-sql-queries
+- **Viva video:** https://drive.google.com/drive/folders/18fqq-TaWgy4HAmMEVoD9gfMPBNpAGQI6?usp=sharing
 
 ---
 
